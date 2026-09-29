@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c135ab47e07a2584c8f748583db0c23d, type: 3}
+  m_Name: Zombie
+  m_EditorClassIdentifier: Assembly-CSharp::ZombieData
+  zombieName: Zombie
+  maxHealth: 100
+  damage: 30
+  moveSpeedRange: {x: 0.7, y: 1.2}
+  attackInterval: 1
+  zombiePrefab: {fileID: 7189363648611577505, guid: 38c2766d3d0ab39119ad23701d054c50, type: 3}
+  deathEffectPrefab: {fileID: 0}
+  hitSound:
+  - {fileID: 8300000, guid: 105d052a77c0c60c7a3907bc687143a1, type: 3}
+  - {fileID: 8300000, guid: c1138ee320d874e9688d5e1db5d67db6, type: 3}
+  deathSound:
+  - {fileID: 8300000, guid: 90f8d428dbf596b2c8afac6f17ba258b, type: 3}
+  - {fileID: 8300000, guid: 5be49865e676c773795e3c69d1dd7ebb, type: 3}
